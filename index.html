@@ -1,0 +1,43 @@
+<html>
+<body bgcolor="cyan" style="
+background-image:url('images/img1.jpg');
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+background-attachment:fixed;
+margin:0;
+height:100vh;
+">
+<form action="verify.jsp">
+<center>
+<h1 style="color:gold;">Task Management Application</h1>
+<table border="1" bgcolor="pink">
+<tr>
+<th>User Type</th>
+<td>
+<select name="t1">
+<option>---Select---</option>
+<option>Admin</option>
+<option>Manager</option>
+<option>Employee</option>
+</select>
+</td>
+</tr>
+<tr>
+<th>Username</th>
+<td><input type="text" name="t2"></td>
+</tr>
+<tr>
+<th>Password</th>
+<td><input type="password" name="t3"></td>
+</tr>
+</table>
+<br>
+<input type="submit" value="Login">
+
+<input type="button" value="Register"
+onclick="window.location='register.jsp'">
+</center>
+</form>
+</body>
+</html>
